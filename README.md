@@ -1,90 +1,64 @@
 # Hi, I'm Chenjie Si 👋
 
-🎓 Undergraduate student in Artificial Intelligence at Xiamen University  
-🔬 Research interests: Mixture-of-Experts, Graph Learning, Efficient AI & Embodied AI  
-🤖 Currently exploring LLM Agents and AI Engineering
+[![School](https://img.shields.io/badge/Xiamen%20University-School%20of%20AI-1e3a8a?style=flat-square)](https://ai.xmu.edu.cn/)
+[![Focus](https://img.shields.io/badge/Focus-MoE%20%7C%20Graph%20Learning%20%7C%20Embodied%20AI%20%7C%20LLM%20Agents-0f766e?style=flat-square)](https://github.com/sikadisamadeisi)
+[![Email](https://img.shields.io/badge/Email-1436450784abc%40gmail.com-ea4335?style=flat-square&logo=gmail&logoColor=white)](mailto:1436450784abc@gmail.com)
 
-## About Me
+🎓 Undergraduate in **Artificial Intelligence** at **Xiamen University**  
+🔬 Researching **Mixture-of-Experts (MoE)**, **Graph Learning**, **Efficient Inference**, and **Embodied AI**  
+🤖 Building **LLM Agent** runtimes and contributing to open-source AI & data infrastructure
 
-I am an undergraduate student at the School of Artificial Intelligence, Xiamen University.
+---
 
-My current research focuses on:
+## 🌟 Open-Source Contributions
 
-- Mixture-of-Experts (MoE)
-- Graph Mixture-of-Experts
-- Hypergraph Learning
-- Model Quantization & Efficient Inference
-- Vision-Language-Action Models
-- Embodied AI
+| Project | Domain | Contribution | Status |
+| :--- | :--- | :--- | :--- |
+| **[xdit-project/xDiT](https://github.com/xdit-project/xDiT)**<br>![Stars](https://img.shields.io/github/stars/xdit-project/xDiT?style=flat-square&color=f59e0b) | Distributed Diffusion Inference | Fixed 5D latent tensor memory-format selection (`channels_last_3d` vs `channels_last`) in 3D VAE decoding for `Qwen-Image` models | [![PR #1038](https://img.shields.io/github/pulls/detail/state/xdit-project/xDiT/1038?style=flat-square&label=PR%20%231038)](https://github.com/xdit-project/xDiT/pull/1038) |
+| **[apache/iceberg-python](https://github.com/apache/iceberg-python)**<br>![Stars](https://img.shields.io/github/stars/apache/iceberg-python?style=flat-square&color=f59e0b) | Apache Data Lakehouse Core | Detected landed commits via written `commit_uuid` manifests when concurrent writers expire all added snapshots, preventing live manifest deletion & duplicate retries | [![PR #4543](https://img.shields.io/github/pulls/detail/state/apache/iceberg-python/4543?style=flat-square&label=PR%20%234543)](https://github.com/apache/iceberg-python/pull/4543) |
+| **[mnemosyne-oss/mnemosyne](https://github.com/mnemosyne-oss/mnemosyne)**<br>![Stars](https://img.shields.io/github/stars/mnemosyne-oss/mnemosyne?style=flat-square&color=f59e0b) | Local-First LLM Agent Memory | Isolated `session`-scoped and `global`-scoped working memories sharing a source during `sleep()` episodic consolidation to prevent cross-session privacy leaks | [![PR #1432](https://img.shields.io/github/pulls/detail/state/mnemosyne-oss/mnemosyne/1432?style=flat-square&label=PR%20%231432)](https://github.com/mnemosyne-oss/mnemosyne/pull/1432) |
 
-I have experience independently conducting deep learning research, including:
+---
 
-- Literature review
-- Model design
-- PyTorch implementation
-- Baseline reproduction
-- Ablation studies
-- Hyperparameter tuning
-- Experimental analysis
-- Academic writing
+## 🔬 About Me & Research
 
-Currently, I am expanding my research background toward **LLM Agent engineering and AI application development**.
+I am an undergraduate researcher at the School of Artificial Intelligence, Xiamen University, experienced in end-to-end deep learning research from literature review, architecture design, and PyTorch implementation to baseline reproduction, ablation studies, and academic writing.
 
-## Current Project
+- **Core Research Areas:** Mixture-of-Experts (MoE) · Graph MoE & Hypergraph Learning · Model Quantization & Efficient Inference · Vision-Language-Action (VLA) & Embodied AI
+- **Engineering Expansion:** Production-grade **LLM Agent** architectures, memory consolidation, tool execution, and distributed AI systems
 
-### 🤖 Research-Coding-Agent — In Progress
+---
 
-A lightweight Agent Runtime for research and coding tasks.
+## 🛠️ Current Project
 
-Planned components:
+### 🤖 [Research-Coding-Agent](https://github.com/sikadisamadeisi/research-coding-agent) *(In Active Development)*
 
-- Agent Loop
-- Tool Calling
-- Context Management
-- Planning
-- Memory
-- Code Repository Understanding
-- Python / Shell Execution
-- MCP Integration
-- Automatic Testing & Retry
-- FastAPI / CLI
-- Docker
+A lightweight, modular Agent Runtime designed for automated research and repository-level coding tasks:
+- **Core Loop:** Planning · Tool Calling · Context & Episodic Memory Management
+- **Execution:** Repository Understanding · Sandboxed Python / Shell Execution · Automatic Testing & Retry
+- **Interfaces:** MCP Integration · FastAPI / CLI · Docker
 
-> 🚧 Currently under active development
+---
 
-## Research Interests
+## 💻 Tech Stack
 
-`Mixture-of-Experts`  
-`Graph Learning`  
-`Model Quantization`  
-`Efficient AI`  
-`Vision-Language-Action`  
-`Embodied AI`  
-`LLM Agents`
+**Languages & Systems**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 
-## Tech Stack
+**AI & Machine Learning**  
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+`Mixture-of-Experts` · `Graph Neural Networks` · `Model Quantization` · `Efficient Inference` · `VLA / Embodied AI` · `LLM Agents & MCP`
 
-### Languages
+---
 
-`Python` `C` `C++`
+## 📫 Contact & Opportunities
 
-### AI / ML
-
-`PyTorch` `Deep Learning` `Graph Neural Networks`  
-`Mixture-of-Experts` `Model Quantization`
-
-### Currently Learning
-
-`LLM Agents` `MCP` `FastAPI` `Docker` `Git` `Linux`
-
-## Currently
-
-- 🔨 Building a Research & Coding Agent from scratch
-- 📖 Learning production-grade Agent architectures
-- 🔬 Working on MoE and Graph MoE research
-- 🚀 Looking for AI / Agent / LLM internship opportunities
-
-## Contact
-
-🎓 Xiamen University  
-📧 Email: your-email@example.com
+- 🚀 Open to **AI / LLM Agent / AI Infra** research & engineering internship opportunities
+- 🎓 School of Artificial Intelligence, Xiamen University
+- 📧 Email: [1436450784abc@gmail.com](mailto:1436450784abc@gmail.com)
