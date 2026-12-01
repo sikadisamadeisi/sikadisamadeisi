@@ -15,8 +15,6 @@
 | Project | Domain | Contribution | Status |
 | :--- | :--- | :--- | :--- |
 | **[xdit-project/xDiT](https://github.com/xdit-project/xDiT)**<br>![Stars](https://img.shields.io/github/stars/xdit-project/xDiT?style=flat-square&color=f59e0b) | Distributed Diffusion Inference | Fixed 5D latent tensor memory-format selection (`channels_last_3d` vs `channels_last`) in 3D VAE decoding for `Qwen-Image` models | [![PR #1038](https://img.shields.io/github/pulls/detail/state/xdit-project/xDiT/1038?style=flat-square&label=PR%20%231038)](https://github.com/xdit-project/xDiT/pull/1038) |
-| **[apache/iceberg-python](https://github.com/apache/iceberg-python)**<br>![Stars](https://img.shields.io/github/stars/apache/iceberg-python?style=flat-square&color=f59e0b) | Apache Data Lakehouse Core | Detected landed commits via written `commit_uuid` manifests when concurrent writers expire all added snapshots, preventing live manifest deletion & duplicate retries | [![PR #4543](https://img.shields.io/github/pulls/detail/state/apache/iceberg-python/4543?style=flat-square&label=PR%20%234543)](https://github.com/apache/iceberg-python/pull/4543) |
-| **[mnemosyne-oss/mnemosyne](https://github.com/mnemosyne-oss/mnemosyne)**<br>![Stars](https://img.shields.io/github/stars/mnemosyne-oss/mnemosyne?style=flat-square&color=f59e0b) | Local-First LLM Agent Memory | Isolated `session`-scoped and `global`-scoped working memories sharing a source during `sleep()` episodic consolidation to prevent cross-session privacy leaks | [![PR #1432](https://img.shields.io/github/pulls/detail/state/mnemosyne-oss/mnemosyne/1432?style=flat-square&label=PR%20%231432)](https://github.com/mnemosyne-oss/mnemosyne/pull/1432) |
 
 ---
 
