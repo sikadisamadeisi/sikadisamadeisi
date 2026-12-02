@@ -14,6 +14,7 @@
 
 | Project | Domain | Contribution | Status |
 | :--- | :--- | :--- | :--- |
+| **[mnemosyne-oss/mnemosyne](https://github.com/mnemosyne-oss/mnemosyne)**<br>![Stars](https://img.shields.io/github/stars/mnemosyne-oss/mnemosyne?style=flat-square&color=f59e0b) | Local-First LLM Agent Memory | Isolated `session`-scoped and `global`-scoped working memories sharing a source during `sleep()` episodic consolidation to prevent cross-session privacy leaks | [![PR #1432](https://img.shields.io/github/pulls/detail/state/mnemosyne-oss/mnemosyne/1432?style=flat-square&label=PR%20%231432)](https://github.com/mnemosyne-oss/mnemosyne/pull/1432) |
 | **[xdit-project/xDiT](https://github.com/xdit-project/xDiT)**<br>![Stars](https://img.shields.io/github/stars/xdit-project/xDiT?style=flat-square&color=f59e0b) | Distributed Diffusion Inference | Fixed 5D latent tensor memory-format selection (`channels_last_3d` vs `channels_last`) in 3D VAE decoding for `Qwen-Image` models | [![PR #1038](https://img.shields.io/github/pulls/detail/state/xdit-project/xDiT/1038?style=flat-square&label=PR%20%231038)](https://github.com/xdit-project/xDiT/pull/1038) |
 
 ---
